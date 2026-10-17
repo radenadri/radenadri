@@ -1,7 +1,5 @@
 # Hi! My name is [Adriana Eka Prayudha](https://radenadri.xyz)👋
 
-[![Twitter: Adri](https://img.shields.io/x/follow/radenadri?style=social)](https://x.com/radenadri)
-
 - 👨‍💻 Living through typing;
 - 📖 Love to learn something new;
 - 🎸 Playing guitar when feeling bored;
